@@ -102,7 +102,7 @@
       <p><img src="https://img.shields.io/badge/-%20-16A36A?style=flat-square" height="10" alt="">&nbsp; <b>AI Development Tools</b></p>
       <table>
         <tr>
-          <td align="center" width="100"><img src="https://cdn.simpleicons.org/openai/142B45" alt="ChatGPT" height="48"><br><sub>ChatGPT</sub></td>
+          <td align="center" width="100"><img src="assets/icons/chatgpt.svg" alt="ChatGPT" height="48"><br><sub>ChatGPT</sub></td>
           <td align="center" width="100"><img src="https://cdn.simpleicons.org/anthropic/8B5CF6" alt="Claude Code" height="48"><br><sub>Claude Code</sub></td>
           <td align="center" width="100"><img src="https://cdn.simpleicons.org/google/16A36A" alt="Antigravity" height="48"><br><sub>Antigravity</sub></td>
         </tr>
