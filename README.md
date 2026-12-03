@@ -193,10 +193,7 @@
 <h2><img src="https://img.shields.io/badge/-%20-3B82F6?style=flat-square" height="14" alt="">&nbsp; GitHub Activity</h2>
 
 <p align="center">
-  <picture>
-    <source media="(max-width: 740px)" srcset="assets/github-activity-mobile.svg">
-    <img width="100%" src="assets/github-activity.svg" alt="GitHub Activity dashboard for Kashifhussain241 showing a contribution heatmap, total contributions, current streak, and longest streak">
-  </picture>
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Kashifhussain241&bg_color=FFFFFF&color=142B45&line=16A36A&point=3B82F6&area=true&hide_border=true&custom_title=GitHub%20Contribution%20Graph" alt="GitHub Contribution Activity Graph for Kashifhussain241" width="100%">
 </p>
 
 ---
