@@ -30,11 +30,32 @@
 
 <h2><img src="https://img.shields.io/badge/-%20-3B82F6?style=flat-square" height="14" alt="">&nbsp; About Me</h2>
 
-I'm a Software Engineer who builds modern web applications, backend systems, REST APIs, and database-driven software. I enjoy turning real requirements into clean, maintainable, practical solutions, from the React interface to the ASP.NET Core API and the SQL Server database behind it.
-
-- **Location:** Islamabad, Pakistan
-- **Education:** BS Software Engineering, Iqra University
-- **Focus:** Frontend interfaces, RESTful backend APIs, and relational database design
+<table>
+  <tr>
+    <td width="42%" align="center" valign="middle">
+      <img src="assets/about-illustration.svg" alt="Developer workspace illustration showing REST APIs, React UI, and SQL Server" width="100%">
+    </td>
+    <td width="58%" valign="top">
+      <p>
+        I'm a Software Engineer who builds modern web applications, backend systems, REST APIs, and database-driven software. I enjoy turning real requirements into clean, maintainable, practical solutions, from the React interface to the ASP.NET Core API and the SQL Server database behind it.
+      </p>
+      <table>
+        <tr>
+          <td width="110"><b>Location</b></td>
+          <td>Islamabad, Pakistan</td>
+        </tr>
+        <tr>
+          <td><b>Education</b></td>
+          <td>BS Software Engineering, Iqra University</td>
+        </tr>
+        <tr>
+          <td><b>Focus</b></td>
+          <td>Frontend interfaces, RESTful backend APIs, relational database design</td>
+        </tr>
+      </table>
+    </td>
+  </tr>
+</table>
 
 ---
 
@@ -42,54 +63,73 @@ I'm a Software Engineer who builds modern web applications, backend systems, RES
 
 <table>
   <tr>
-    <td width="150"><b>Frontend</b></td>
-    <td>
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/react/react-original.svg" alt="React.js" title="React.js" height="38">&nbsp;&nbsp;
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/javascript/javascript-original.svg" alt="JavaScript" title="JavaScript" height="38">&nbsp;&nbsp;
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/html5/html5-original.svg" alt="HTML5" title="HTML5" height="38">&nbsp;&nbsp;
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/css3/css3-original.svg" alt="CSS3" title="CSS3" height="38">&nbsp;&nbsp;
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/bootstrap/bootstrap-original.svg" alt="Bootstrap" title="Bootstrap" height="38">
+    <td width="50%" valign="top">
+      <p><img src="https://img.shields.io/badge/-%20-3B82F6?style=flat-square" height="10" alt="">&nbsp; <b>Frontend Development</b></p>
+      <table>
+        <tr>
+          <td align="center" width="76"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/react/react-original.svg" alt="React.js" height="40"><br><sub>React.js</sub></td>
+          <td align="center" width="76"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/javascript/javascript-original.svg" alt="JavaScript" height="40"><br><sub>JavaScript</sub></td>
+          <td align="center" width="76"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/html5/html5-original.svg" alt="HTML5" height="40"><br><sub>HTML5</sub></td>
+          <td align="center" width="76"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/css3/css3-original.svg" alt="CSS3" height="40"><br><sub>CSS3</sub></td>
+          <td align="center" width="76"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/bootstrap/bootstrap-original.svg" alt="Bootstrap" height="40"><br><sub>Bootstrap</sub></td>
+        </tr>
+      </table>
+    </td>
+    <td width="50%" valign="top">
+      <p><img src="https://img.shields.io/badge/-%20-16A36A?style=flat-square" height="10" alt="">&nbsp; <b>Backend Development</b></p>
+      <table>
+        <tr>
+          <td align="center" width="84"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/csharp/csharp-original.svg" alt="C#" height="40"><br><sub>C#</sub></td>
+          <td align="center" width="84"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/dot-net/dot-net-original.svg" alt=".NET" height="40"><br><sub>.NET</sub></td>
+          <td align="center" width="84"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/dotnetcore/dotnetcore-original.svg" alt="ASP.NET Core" height="40"><br><sub>ASP.NET Core</sub></td>
+          <td align="center" width="84"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/python/python-original.svg" alt="Python" height="40"><br><sub>Python</sub></td>
+        </tr>
+      </table>
     </td>
   </tr>
   <tr>
-    <td><b>Backend</b></td>
-    <td>
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/csharp/csharp-original.svg" alt="C#" title="C#" height="38">&nbsp;&nbsp;
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/dotnetcore/dotnetcore-original.svg" alt="ASP.NET Core / .NET" title="ASP.NET Core / .NET" height="38">&nbsp;&nbsp;
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/python/python-original.svg" alt="Python" title="Python" height="38">
+    <td width="50%" valign="top">
+      <p><img src="https://img.shields.io/badge/-%20-8B5CF6?style=flat-square" height="10" alt="">&nbsp; <b>Database</b></p>
+      <table>
+        <tr>
+          <td align="center" width="110"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/microsoftsqlserver/microsoftsqlserver-plain.svg" alt="SQL Server" height="40"><br><sub>SQL Server</sub></td>
+          <td align="center" width="110"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/mysql/mysql-original.svg" alt="MySQL" height="40"><br><sub>MySQL</sub></td>
+        </tr>
+      </table>
+    </td>
+    <td width="50%" valign="top">
+      <p><img src="https://img.shields.io/badge/-%20-142B45?style=flat-square" height="10" alt="">&nbsp; <b>Development Tools</b></p>
+      <table>
+        <tr>
+          <td align="center" width="76"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/git/git-original.svg" alt="Git" height="40"><br><sub>Git</sub></td>
+          <td align="center" width="76"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/github/github-original.svg" alt="GitHub" height="40"><br><sub>GitHub</sub></td>
+          <td align="center" width="76"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/vscode/vscode-original.svg" alt="VS Code" height="40"><br><sub>VS Code</sub></td>
+          <td align="center" width="76"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/visualstudio/visualstudio-plain.svg" alt="Visual Studio" height="40"><br><sub>Visual Studio</sub></td>
+          <td align="center" width="76"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/swagger/swagger-original.svg" alt="Swagger" height="40"><br><sub>Swagger</sub></td>
+        </tr>
+      </table>
     </td>
   </tr>
   <tr>
-    <td><b>Databases</b></td>
-    <td>
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/microsoftsqlserver/microsoftsqlserver-plain.svg" alt="Microsoft SQL Server" title="Microsoft SQL Server" height="38">&nbsp;&nbsp;
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/mysql/mysql-original.svg" alt="MySQL" title="MySQL" height="38">
+    <td width="50%" valign="top">
+      <p><img src="https://img.shields.io/badge/-%20-16A36A?style=flat-square" height="10" alt="">&nbsp; <b>AI Development Tools</b></p>
+      <table>
+        <tr>
+          <td align="center" width="100"><img src="https://cdn.simpleicons.org/openai/142B45" alt="ChatGPT" height="40"><br><sub>ChatGPT</sub></td>
+          <td align="center" width="100"><img src="https://cdn.simpleicons.org/anthropic/8B5CF6" alt="Claude Code" height="40"><br><sub>Claude Code</sub></td>
+          <td align="center" width="100"><img src="https://cdn.simpleicons.org/google/16A36A" alt="Antigravity" height="40"><br><sub>Antigravity</sub></td>
+        </tr>
+      </table>
     </td>
-  </tr>
-  <tr>
-    <td><b>Development Tools</b></td>
-    <td>
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/git/git-original.svg" alt="Git" title="Git" height="38">&nbsp;&nbsp;
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/github/github-original.svg" alt="GitHub" title="GitHub" height="38">&nbsp;&nbsp;
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/vscode/vscode-original.svg" alt="Visual Studio Code" title="Visual Studio Code" height="38">&nbsp;&nbsp;
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/visualstudio/visualstudio-plain.svg" alt="Visual Studio" title="Visual Studio" height="38">&nbsp;&nbsp;
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/swagger/swagger-original.svg" alt="Swagger" title="Swagger" height="38">
-    </td>
-  </tr>
-  <tr>
-    <td><b>AI-Assisted Tools</b></td>
-    <td>
-      <img src="https://img.shields.io/badge/ChatGPT-142B45?style=flat-square&logo=openai&logoColor=white" alt="ChatGPT" height="28">&nbsp;
-      <img src="https://img.shields.io/badge/Claude%20Code-8B5CF6?style=flat-square&logo=anthropic&logoColor=white" alt="Claude Code" height="28">&nbsp;
-      <img src="https://img.shields.io/badge/Antigravity-16A36A?style=flat-square&logo=google&logoColor=white" alt="Antigravity" height="28">
-    </td>
-  </tr>
-  <tr>
-    <td><b>Creative Tools</b></td>
-    <td>
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/photoshop/photoshop-original.svg" alt="Adobe Photoshop" title="Adobe Photoshop" height="38">&nbsp;&nbsp;
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/premierepro/premierepro-original.svg" alt="Adobe Premiere Pro" title="Adobe Premiere Pro" height="38">&nbsp;&nbsp;
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/canva/canva-original.svg" alt="Canva" title="Canva" height="38">
+    <td width="50%" valign="top">
+      <p><img src="https://img.shields.io/badge/-%20-3B82F6?style=flat-square" height="10" alt="">&nbsp; <b>Design and Creative Tools</b></p>
+      <table>
+        <tr>
+          <td align="center" width="100"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/photoshop/photoshop-original.svg" alt="Photoshop" height="40"><br><sub>Photoshop</sub></td>
+          <td align="center" width="100"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/premierepro/premierepro-original.svg" alt="Premiere Pro" height="40"><br><sub>Premiere Pro</sub></td>
+          <td align="center" width="100"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/canva/canva-original.svg" alt="Canva" height="40"><br><sub>Canva</sub></td>
+        </tr>
+      </table>
     </td>
   </tr>
 </table>
