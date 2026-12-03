@@ -9,7 +9,9 @@
     <circle cx="740" cy="88" r="2"/><circle cx="760" cy="88" r="2"/><circle cx="780" cy="88" r="2"/><circle cx="800" cy="88" r="2"/><circle cx="820" cy="88" r="2"/><circle cx="840" cy="88" r="2"/><circle cx="860" cy="88" r="2"/>
     <circle cx="740" cy="108" r="2"/><circle cx="760" cy="108" r="2"/><circle cx="780" cy="108" r="2"/><circle cx="800" cy="108" r="2"/><circle cx="820" cy="108" r="2"/><circle cx="840" cy="108" r="2"/><circle cx="860" cy="108" r="2"/>
   </g>
-  <text x="760" y="106" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="44" font-weight="700" fill="#E2E8F0">&lt;/&gt;</text>
+  <text x="760" y="106" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="44" font-weight="700" fill="#CBD5E1">&lt;/&gt;
+    <animate attributeName="opacity" values="0.35;0.85;0.35" dur="4s" repeatCount="indefinite"/>
+  </text>
 
   <!-- KH Avatar -->
   <rect x="44" y="42" width="68" height="68" rx="14" fill="#2563EB"/>
