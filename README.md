@@ -59,7 +59,7 @@ I'm a Software Engineering graduate who builds modern web applications, backend 
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://github.com/Kashifhussain241/YOUR-PORTFOLIO-REPO">
+      <a href="https://github.com/Kashifhussain241/portfolio">
         <img src="assets/screenshots/portfolio.png" alt="Personal developer portfolio screenshot" width="100%">
       </a>
       <h3>Personal Developer Portfolio</h3>
@@ -70,7 +70,7 @@ I'm a Software Engineering graduate who builds modern web applications, backend 
         <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/html5/html5-original.svg" alt="HTML5" height="32">&nbsp;
         <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/css3/css3-original.svg" alt="CSS3" height="32">
       </p>
-      <p><a href="https://github.com/Kashifhussain241/YOUR-PORTFOLIO-REPO"><b>Repository</b></a></p>
+      <p><a href="https://github.com/Kashifhussain241/portfolio"><b>Repository</b></a></p>
     </td>
     <td width="50%"></td>
   </tr>
@@ -150,7 +150,7 @@ Advanced React.js &nbsp;·&nbsp; ASP.NET Core Web API &nbsp;·&nbsp; Authenticat
 | **GitHub** | [github.com/Kashifhussain241](https://github.com/Kashifhussain241) |
 | **LinkedIn** | [linkedin.com/in/kashif-hussain-8b131a299](https://www.linkedin.com/in/kashif-hussain-8b131a299/) |
 | **Email** | `your-professional-email@example.com` (placeholder) |
-| **Portfolio** | `https://your-portfolio-url.com` (placeholder) |
+| **Portfolio** | [kashifhussain241.github.io/portfolio](https://kashifhussain241.github.io/portfolio/) |
 
 ---
 
