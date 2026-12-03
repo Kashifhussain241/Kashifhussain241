@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/header.png" alt="Kashif Hussain — Full-Stack Developer and Software Engineer" width="100%">
+  <img src="assets/header.svg" alt="Kashif Hussain — Full-Stack Developer and Software Engineer" width="100%">
 </p>
 
 <p align="center">
@@ -7,14 +7,23 @@
 </p>
 
 <p align="center">
-  BS Software Engineering, Iqra University &nbsp;·&nbsp; Islamabad, Pakistan
+  <img src="https://img.shields.io/badge/BS%20Software%20Engineering-Iqra%20University-142B45?style=flat-square&logo=academia&logoColor=white" alt="BS Software Engineering, Iqra University">&nbsp;
+  <img src="https://img.shields.io/badge/Islamabad%2C%20Pakistan-16A36A?style=flat-square&logo=googlemaps&logoColor=white" alt="Islamabad, Pakistan">
 </p>
 
 <p align="center">
-  <a href="https://github.com/Kashifhussain241">GitHub</a> &nbsp;·&nbsp;
-  <a href="https://www.linkedin.com/in/kashif-hussain-8b131a299/">LinkedIn</a> &nbsp;·&nbsp;
-  <a href="https://kashifhussain241.github.io/portfolio/">Portfolio</a> &nbsp;·&nbsp;
-  <a href="#connect">Contact</a>
+  <a href="https://github.com/Kashifhussain241">
+    <img src="https://img.shields.io/badge/GitHub-142B45?style=flat-square&logo=github&logoColor=white" alt="GitHub">
+  </a>&nbsp;
+  <a href="https://www.linkedin.com/in/kashif-hussain-8b131a299/">
+    <img src="https://img.shields.io/badge/LinkedIn-3B82F6?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn">
+  </a>&nbsp;
+  <a href="https://kashifhussain241.github.io/portfolio/">
+    <img src="https://img.shields.io/badge/Portfolio-8B5CF6?style=flat-square&logo=googlechrome&logoColor=white" alt="Portfolio">
+  </a>&nbsp;
+  <a href="#connect">
+    <img src="https://img.shields.io/badge/Contact-16A36A?style=flat-square&logo=gmail&logoColor=white" alt="Contact">
+  </a>
 </p>
 
 ---
