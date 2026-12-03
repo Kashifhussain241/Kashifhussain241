@@ -15,7 +15,7 @@
   <rect x="4" y="70" width="512" height="54" rx="16" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.2" filter="url(#shadow)"/>
   <rect x="18" y="82" width="4" height="30" rx="2" fill="#3B82F6"/>
   <text x="34" y="93" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="11" font-weight="700" letter-spacing="0.8" fill="#64748B">EDUCATION</text>
-  <text x="34" y="111" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="14" font-weight="600" fill="#142B45">BS Software Engineering, Iqra University</text>
+  <text x="34" y="111" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="14" font-weight="600" fill="#142B45">BS Software Engineering</text>
 
   <!-- Card 3: Focus -->
   <rect x="4" y="136" width="512" height="54" rx="16" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.2" filter="url(#shadow)"/>

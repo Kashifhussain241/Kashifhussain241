@@ -7,7 +7,7 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/BS%20Software%20Engineering-Iqra%20University-142B45?style=flat-square&logo=academia&logoColor=white" alt="BS Software Engineering, Iqra University">&nbsp;
+  <img src="https://img.shields.io/badge/BS%20Software%20Engineering-142B45?style=flat-square&logo=academia&logoColor=white" alt="BS Software Engineering">&nbsp;
   <img src="https://img.shields.io/badge/Islamabad%2C%20Pakistan-16A36A?style=flat-square&logo=googlemaps&logoColor=white" alt="Islamabad, Pakistan">
 </p>
 
@@ -39,7 +39,7 @@
       <p>
         I'm a Software Engineer who builds modern web applications, backend systems, REST APIs, and database-driven software. I enjoy turning real requirements into clean, maintainable, practical solutions, from the React interface to the ASP.NET Core API and the SQL Server database behind it.
       </p>
-      <img src="assets/about-cards.svg" alt="Location: Islamabad, Pakistan | Education: BS Software Engineering, Iqra University | Focus: Frontend interfaces, RESTful backend APIs, relational database design" width="100%">
+      <img src="assets/about-cards.svg" alt="Location: Islamabad, Pakistan | Education: BS Software Engineering | Focus: Frontend interfaces, RESTful backend APIs, relational database design" width="100%">
     </td>
   </tr>
 </table>

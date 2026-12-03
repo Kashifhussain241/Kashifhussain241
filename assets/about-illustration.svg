@@ -3,8 +3,14 @@
   <!-- Subtle decorative circles -->
   <circle cx="52" cy="48" r="24" fill="#16A36A" opacity="0.08"/>
   <circle cx="332" cy="248" r="32" fill="#3B82F6" opacity="0.08"/>
-  <circle cx="320" cy="54" r="6" fill="#16A36A" opacity="0.35"/>
-  <circle cx="48" cy="248" r="5" fill="#3B82F6" opacity="0.35"/>
+  <circle cx="320" cy="54" r="6" fill="#16A36A" opacity="0.35">
+    <animate attributeName="r" values="5;8;5" dur="3.5s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="0.35;0.7;0.35" dur="3.5s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="48" cy="248" r="5" fill="#3B82F6" opacity="0.35">
+    <animate attributeName="r" values="4;7;4" dur="4s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="0.35;0.65;0.35" dur="4s" repeatCount="indefinite"/>
+  </circle>
 
   <!-- Code editor window -->
   <rect x="38" y="42" width="304" height="196" rx="14" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.5"/>
