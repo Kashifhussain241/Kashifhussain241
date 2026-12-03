@@ -19,7 +19,7 @@
 
 ---
 
-## About Me
+<h2><img src="https://img.shields.io/badge/-%20-3B82F6?style=flat-square" height="14" alt="">&nbsp; About Me</h2>
 
 I'm a Software Engineer who builds modern web applications, backend systems, REST APIs, and database-driven software. I enjoy turning real requirements into clean, maintainable, practical solutions, from the React interface to the ASP.NET Core API and the SQL Server database behind it.
 
@@ -29,7 +29,7 @@ I'm a Software Engineer who builds modern web applications, backend systems, RES
 
 ---
 
-## Technology Stack
+<h2><img src="https://img.shields.io/badge/-%20-3B82F6?style=flat-square" height="14" alt="">&nbsp; Technology Stack</h2>
 
 <table>
   <tr>
@@ -83,7 +83,7 @@ I'm a Software Engineer who builds modern web applications, backend systems, RES
 
 ---
 
-## Featured Projects
+<h2><img src="https://img.shields.io/badge/-%20-3B82F6?style=flat-square" height="14" alt="">&nbsp; Featured Projects</h2>
 
 <table>
   <tr>
@@ -135,7 +135,7 @@ I'm a Software Engineer who builds modern web applications, backend systems, RES
 
 ---
 
-## GitHub Activity
+<h2><img src="https://img.shields.io/badge/-%20-3B82F6?style=flat-square" height="14" alt="">&nbsp; GitHub Activity</h2>
 
 <p align="center">
   <picture>
@@ -146,7 +146,7 @@ I'm a Software Engineer who builds modern web applications, backend systems, RES
 
 ---
 
-## Contribution Snake
+<h2><img src="https://img.shields.io/badge/-%20-3B82F6?style=flat-square" height="14" alt="">&nbsp; Contribution Snake</h2>
 
 <p align="center">
   <img src="https://raw.githubusercontent.com/Kashifhussain241/Kashifhussain241/output/github-contribution-grid-snake.svg" alt="GitHub contribution snake animation for Kashifhussain241">
@@ -154,7 +154,7 @@ I'm a Software Engineer who builds modern web applications, backend systems, RES
 
 ---
 
-## Developer Workspace
+<h2><img src="https://img.shields.io/badge/-%20-3B82F6?style=flat-square" height="14" alt="">&nbsp; Developer Workspace</h2>
 
 <p align="center">
   <img src="assets/banner.png" alt="Developer workspace banner showing React.js, C#, .NET, Python, SQL Server, VS Code, ChatGPT, Claude Code and Antigravity" width="100%">
@@ -162,7 +162,7 @@ I'm a Software Engineer who builds modern web applications, backend systems, RES
 
 ---
 
-<h2 id="connect" align="center">Contact &amp; Connect</h2>
+<h2 id="connect" align="center"><img src="https://img.shields.io/badge/-%20-3B82F6?style=flat-square" height="14" alt="">&nbsp; Contact &amp; Connect</h2>
 
 <p align="center">
   <a href="https://github.com/Kashifhussain241">
