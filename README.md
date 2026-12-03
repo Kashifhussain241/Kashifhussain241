@@ -69,7 +69,11 @@ I'm a Software Engineer who builds modern web applications, backend systems, RES
   </tr>
   <tr>
     <td><b>AI-Assisted Tools</b></td>
-    <td>ChatGPT &nbsp;·&nbsp; Claude Code &nbsp;·&nbsp; Antigravity</td>
+    <td>
+      <img src="https://img.shields.io/badge/ChatGPT-142B45?style=flat-square&logo=openai&logoColor=white" alt="ChatGPT" height="28">&nbsp;
+      <img src="https://img.shields.io/badge/Claude%20Code-8B5CF6?style=flat-square&logo=anthropic&logoColor=white" alt="Claude Code" height="28">&nbsp;
+      <img src="https://img.shields.io/badge/Antigravity-16A36A?style=flat-square&logo=google&logoColor=white" alt="Antigravity" height="28">
+    </td>
   </tr>
   <tr>
     <td><b>Creative Tools</b></td>
@@ -93,6 +97,11 @@ I'm a Software Engineer who builds modern web applications, backend systems, RES
       </a>
       <h3>Personal Developer Portfolio</h3>
       <p>Responsive developer portfolio showcasing selected projects, technical skills, and contact details.</p>
+      <ul>
+        <li>Clean, mobile-friendly layout built with React.js</li>
+        <li>Interactive project showcase and contact section</li>
+        <li>Deployed live on GitHub Pages</li>
+      </ul>
       <p>
         <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/react/react-original.svg" alt="React.js" height="28">&nbsp;
         <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/javascript/javascript-original.svg" alt="JavaScript" height="28">&nbsp;
@@ -108,6 +117,11 @@ I'm a Software Engineer who builds modern web applications, backend systems, RES
       <img src="assets/screenshots/tj-sports-complex.png" alt="TJ Sports Complex application screenshot" width="100%">
       <h3>TJ Sports Complex</h3>
       <p>Sports facility management web application with tournament scheduling and membership management features.</p>
+      <ul>
+        <li>Tournament and match scheduling workflows</li>
+        <li>Member registration and facility management</li>
+        <li>ASP.NET Core REST API with SQL Server persistence</li>
+      </ul>
       <p>
         <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/react/react-original.svg" alt="React.js" height="28">&nbsp;
         <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/csharp/csharp-original.svg" alt="C#" height="28">&nbsp;
@@ -122,6 +136,11 @@ I'm a Software Engineer who builds modern web applications, backend systems, RES
       <img src="assets/screenshots/driverdoc.png" alt="DriverDoc application screenshot" width="100%">
       <h3>DriverDoc</h3>
       <p>Vehicle maintenance management application powered by an ASP.NET Core REST API and SQL Server backend.</p>
+      <ul>
+        <li>Vehicle service history and maintenance tracking</li>
+        <li>RESTful API endpoints for records and schedules</li>
+        <li>Relational SQL Server data model</li>
+      </ul>
       <p>
         <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/react/react-original.svg" alt="React.js" height="28">&nbsp;
         <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/dotnetcore/dotnetcore-original.svg" alt="ASP.NET Core Web API" height="28">&nbsp;
