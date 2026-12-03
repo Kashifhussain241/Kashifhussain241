@@ -171,8 +171,8 @@
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <img src="assets/screenshots/driverdoc.png" alt="DriverDoc application screenshot" width="100%">
-      <h3>DriverDoc</h3>
+      <img src="assets/screenshots/drovby.png" alt="Drovby application screenshot" width="100%">
+      <h3>Drovby (DriverDoc)</h3>
       <p>Vehicle maintenance management application powered by an ASP.NET Core REST API and SQL Server backend.</p>
       <ul>
         <li>Vehicle service history and maintenance tracking</li>
