@@ -121,18 +121,11 @@ I'm a Software Engineering graduate who builds modern web applications, backend 
 
 ---
 
-## GitHub Activity
-
 <p align="center">
-  <img height="160" src="https://github-readme-stats.vercel.app/api?username=Kashifhussain241&show_icons=true&hide_border=true&bg_color=FFFFFF&title_color=0F172A&text_color=64748B&icon_color=2563EB&hide=issues" alt="GitHub contribution statistics for Kashifhussain241">
-  &nbsp;
-  <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Kashifhussain241&layout=compact&hide_border=true&bg_color=FFFFFF&title_color=0F172A&text_color=64748B" alt="Most used programming languages">
-</p>
-<p align="center">
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=Kashifhussain241&bg_color=FFFFFF&color=64748B&line=2563EB&point=0F172A&area=true&area_color=2563EB&hide_border=true&custom_title=Contribution%20Activity" alt="Contribution activity graph for Kashifhussain241">
-</p>
-<p align="center">
-  <img height="140" src="https://streak-stats.demolab.com?user=Kashifhussain241&hide_border=true&background=FFFFFF&ring=2563EB&fire=2563EB&currStreakLabel=0F172A&sideLabels=64748B&currStreakNum=0F172A&sideNums=0F172A&dates=64748B" alt="GitHub contribution streak">
+  <picture>
+    <source media="(max-width: 740px)" srcset="assets/github-activity-mobile.svg">
+    <img width="100%" src="assets/github-activity.svg" alt="GitHub Activity dashboard for Kashifhussain241 showing a contribution heatmap, total contributions, current streak, and longest streak">
+  </picture>
 </p>
 
 ---
