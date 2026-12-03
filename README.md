@@ -26,7 +26,9 @@
   </a>
 </p>
 
----
+<p align="center">
+  <img src="assets/wave-divider.svg" alt="" width="100%">
+</p>
 
 <h2><img src="https://img.shields.io/badge/-%20-3B82F6?style=flat-square" height="14" alt="">&nbsp; About Me</h2>
 
@@ -234,7 +236,9 @@
   </a>
 </p>
 
----
+<p align="center">
+  <img src="assets/wave-divider.svg" alt="" width="100%">
+</p>
 
 <p align="center">
   <img src="assets/footer-card.svg" alt="Open to junior and entry-level full-stack roles, including remote opportunities." width="100%">
