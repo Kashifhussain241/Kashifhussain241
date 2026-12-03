@@ -237,6 +237,5 @@
 ---
 
 <p align="center">
-  Open to junior and entry-level full-stack roles, including remote opportunities.<br>
-  I'm always glad to talk about building reliable, well-designed software.
+  <img src="assets/footer-card.svg" alt="Open to junior and entry-level full-stack roles, including remote opportunities." width="100%">
 </p>
