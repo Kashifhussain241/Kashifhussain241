@@ -2,6 +2,8 @@
   <img src="assets/header.svg" alt="Kashif Hussain — Full-Stack Developer and Software Engineer" width="100%">
 </p>
 
+<h1 align="center">Kashif Hussain — Full-Stack Developer &amp; Software Engineer</h1>
+
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=20&duration=3200&pause=1000&color=16A36A&center=true&vCenter=true&width=520&lines=Full-Stack+Developer;Software+Engineer;React.js+Developer;ASP.NET+Core+Developer;Backend+Developer" alt="Full-Stack Developer | Software Engineer | React.js Developer | ASP.NET Core Developer">
 </p>
