@@ -59,6 +59,7 @@
       <table>
         <tr>
           <td align="center" width="76"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/react/react-original.svg" alt="React.js" height="48"><br><sub>React.js</sub></td>
+          <td align="center" width="76"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/typescript/typescript-original.svg" alt="TypeScript" height="48"><br><sub>TypeScript</sub></td>
           <td align="center" width="76"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/javascript/javascript-original.svg" alt="JavaScript" height="48"><br><sub>JavaScript</sub></td>
           <td align="center" width="76"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/html5/html5-original.svg" alt="HTML5" height="48"><br><sub>HTML5</sub></td>
           <td align="center" width="76"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/css3/css3-original.svg" alt="CSS3" height="48"><br><sub>CSS3</sub></td>
