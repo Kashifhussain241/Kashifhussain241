@@ -166,7 +166,11 @@
         <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/dotnetcore/dotnetcore-original.svg" alt="ASP.NET Core" height="28">&nbsp;
         <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/microsoftsqlserver/microsoftsqlserver-plain.svg" alt="Microsoft SQL Server" height="28">
       </p>
-      <p><i>Private / In-progress repository</i></p>
+      <p>
+        <a href="https://app.drovby.com"><b>User Interface</b></a> &nbsp;·&nbsp;
+        <a href="https://admin.drovby.com/admin/login"><b>Admin Interface</b></a><br>
+        <sub><i>Private company repository</i></sub>
+      </p>
     </td>
   </tr>
   <tr>
@@ -184,7 +188,11 @@
         <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/dotnetcore/dotnetcore-original.svg" alt="ASP.NET Core Web API" height="28">&nbsp;
         <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/microsoftsqlserver/microsoftsqlserver-plain.svg" alt="Microsoft SQL Server" height="28">
       </p>
-      <p><i>Private / In-progress repository</i></p>
+      <p>
+        <a href="https://app.drovby.com"><b>User Interface</b></a> &nbsp;·&nbsp;
+        <a href="https://admin.drovby.com/admin/login"><b>Admin Interface</b></a><br>
+        <sub><i>Private company repository</i></sub>
+      </p>
     </td>
     <td width="50%"></td>
   </tr>
