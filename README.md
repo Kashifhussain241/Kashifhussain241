@@ -143,14 +143,23 @@ Advanced React.js &nbsp;·&nbsp; ASP.NET Core Web API &nbsp;·&nbsp; Authenticat
 
 ---
 
-<h2 id="connect">Connect With Me</h2>
+<h2 id="connect" align="center">Connect With Me</h2>
 
-| | |
-|---|---|
-| **GitHub** | [github.com/Kashifhussain241](https://github.com/Kashifhussain241) |
-| **LinkedIn** | [linkedin.com/in/kashif-hussain-8b131a299](https://www.linkedin.com/in/kashif-hussain-8b131a299/) |
-| **Email** | `your-professional-email@example.com` (placeholder) |
-| **Portfolio** | [kashifhussain241.github.io/portfolio](https://kashifhussain241.github.io/portfolio/) |
+<p align="center">
+  <a href="https://github.com/Kashifhussain241">
+    <img src="https://img.shields.io/badge/GitHub-Kashifhussain241-0F172A?style=for-the-badge&logo=github&logoColor=white" alt="Kashif Hussain on GitHub">
+  </a>
+  <a href="https://www.linkedin.com/in/kashif-hussain-8b131a299/">
+    <img src="https://img.shields.io/badge/LinkedIn-Kashif%20Hussain-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="Kashif Hussain on LinkedIn">
+  </a>
+  <br>
+  <a href="mailto:kashif.com.pk123@gmail.com">
+    <img src="https://img.shields.io/badge/Email-kashif.com.pk123%40gmail.com-2563EB?style=for-the-badge&logo=gmail&logoColor=white" alt="Email Kashif Hussain">
+  </a>
+  <a href="https://kashifhussain241.github.io/portfolio/">
+    <img src="https://img.shields.io/badge/Portfolio-Live%20Site-2563EB?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Kashif Hussain live portfolio">
+  </a>
+</p>
 
 ---
 
