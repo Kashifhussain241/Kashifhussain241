@@ -34,172 +34,144 @@
 
 <h2><img src="https://img.shields.io/badge/-%20-3B82F6?style=flat-square" height="14" alt="">&nbsp; About Me</h2>
 
-<table>
-  <tr>
-    <td width="42%" align="center" valign="middle">
-      <img src="assets/about-illustration.svg" alt="Developer workspace illustration showing REST APIs, React UI, and SQL Server" width="100%">
-    </td>
-    <td width="58%" valign="top">
-      <p>
-        I'm a Software Engineer who builds modern web applications, backend systems, REST APIs, and database-driven software. I enjoy turning real requirements into clean, maintainable, practical solutions, from the React interface to the ASP.NET Core API and the SQL Server database behind it.
-      </p>
-      <img src="assets/about-cards.svg" alt="Location: Islamabad, Pakistan | Education: BS Software Engineering | Focus: Frontend interfaces, RESTful backend APIs, relational database design" width="100%">
-    </td>
-  </tr>
-</table>
+<p align="center">
+  <img src="assets/about-illustration.svg" alt="Developer workspace illustration showing REST APIs, React UI, and SQL Server" width="380">
+</p>
+
+<p>
+  I'm a Software Engineer who builds modern web applications, backend systems, REST APIs, and database-driven software. I enjoy turning real requirements into clean, maintainable, practical solutions, from the React interface to the ASP.NET Core API and the SQL Server database behind it.
+</p>
+
+<p align="center">
+  <img src="assets/about-cards.svg" alt="Location: Islamabad, Pakistan | Education: BS Software Engineering | Focus: Frontend interfaces, RESTful backend APIs, relational database design" width="540">
+</p>
 
 ---
 
 <h2><img src="https://img.shields.io/badge/-%20-3B82F6?style=flat-square" height="14" alt="">&nbsp; Technology Stack</h2>
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <p><img src="https://img.shields.io/badge/-%20-3B82F6?style=flat-square" height="10" alt="">&nbsp; <b>Frontend Development</b></p>
-      <table>
-        <tr>
-          <td align="center" width="76"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/react/react-original.svg" alt="React.js" height="48"><br><sub>React.js</sub></td>
-          <td align="center" width="76"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/typescript/typescript-original.svg" alt="TypeScript" height="48"><br><sub>TypeScript</sub></td>
-          <td align="center" width="76"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/javascript/javascript-original.svg" alt="JavaScript" height="48"><br><sub>JavaScript</sub></td>
-          <td align="center" width="76"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/html5/html5-original.svg" alt="HTML5" height="48"><br><sub>HTML5</sub></td>
-          <td align="center" width="76"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/css3/css3-original.svg" alt="CSS3" height="48"><br><sub>CSS3</sub></td>
-          <td align="center" width="76"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/bootstrap/bootstrap-original.svg" alt="Bootstrap" height="48"><br><sub>Bootstrap</sub></td>
-        </tr>
-      </table>
-    </td>
-    <td width="50%" valign="top">
-      <p><img src="https://img.shields.io/badge/-%20-16A36A?style=flat-square" height="10" alt="">&nbsp; <b>Backend Development</b></p>
-      <table>
-        <tr>
-          <td align="center" width="84"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/csharp/csharp-original.svg" alt="C#" height="48"><br><sub>C#</sub></td>
-          <td align="center" width="84"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/dot-net/dot-net-original.svg" alt=".NET" height="48"><br><sub>.NET</sub></td>
-          <td align="center" width="84"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/dotnetcore/dotnetcore-original.svg" alt="ASP.NET Core" height="48"><br><sub>ASP.NET Core</sub></td>
-          <td align="center" width="84"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/python/python-original.svg" alt="Python" height="48"><br><sub>Python</sub></td>
-        </tr>
-      </table>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <p><img src="https://img.shields.io/badge/-%20-8B5CF6?style=flat-square" height="10" alt="">&nbsp; <b>Database</b></p>
-      <table>
-        <tr>
-          <td align="center" width="110"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/microsoftsqlserver/microsoftsqlserver-plain.svg" alt="SQL Server" height="48"><br><sub>SQL Server</sub></td>
-          <td align="center" width="110"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/mysql/mysql-original.svg" alt="MySQL" height="48"><br><sub>MySQL</sub></td>
-        </tr>
-      </table>
-    </td>
-    <td width="50%" valign="top">
-      <p><img src="https://img.shields.io/badge/-%20-142B45?style=flat-square" height="10" alt="">&nbsp; <b>Development Tools</b></p>
-      <table>
-        <tr>
-          <td align="center" width="76"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/git/git-original.svg" alt="Git" height="48"><br><sub>Git</sub></td>
-          <td align="center" width="76"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/github/github-original.svg" alt="GitHub" height="48"><br><sub>GitHub</sub></td>
-          <td align="center" width="76"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/vscode/vscode-original.svg" alt="VS Code" height="48"><br><sub>VS Code</sub></td>
-          <td align="center" width="76"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/visualstudio/visualstudio-plain.svg" alt="Visual Studio" height="48"><br><sub>Visual Studio</sub></td>
-          <td align="center" width="76"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/swagger/swagger-original.svg" alt="Swagger" height="48"><br><sub>Swagger</sub></td>
-        </tr>
-      </table>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <p><img src="https://img.shields.io/badge/-%20-16A36A?style=flat-square" height="10" alt="">&nbsp; <b>AI Development Tools</b></p>
-      <table>
-        <tr>
-          <td align="center" width="100"><img src="assets/icons/chatgpt.svg" alt="ChatGPT" height="48"><br><sub>ChatGPT</sub></td>
-          <td align="center" width="100"><img src="https://cdn.simpleicons.org/anthropic/8B5CF6" alt="Claude Code" height="48"><br><sub>Claude Code</sub></td>
-          <td align="center" width="100"><img src="https://cdn.simpleicons.org/google/16A36A" alt="Antigravity" height="48"><br><sub>Antigravity</sub></td>
-        </tr>
-      </table>
-    </td>
-    <td width="50%" valign="top">
-      <p><img src="https://img.shields.io/badge/-%20-3B82F6?style=flat-square" height="10" alt="">&nbsp; <b>Design and Creative Tools</b></p>
-      <table>
-        <tr>
-          <td align="center" width="100"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/photoshop/photoshop-original.svg" alt="Photoshop" height="48"><br><sub>Photoshop</sub></td>
-          <td align="center" width="100"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/premierepro/premierepro-original.svg" alt="Premiere Pro" height="48"><br><sub>Premiere Pro</sub></td>
-          <td align="center" width="100"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/canva/canva-original.svg" alt="Canva" height="48"><br><sub>Canva</sub></td>
-        </tr>
-      </table>
-    </td>
-  </tr>
-</table>
+<h3><img src="https://img.shields.io/badge/-%20-3B82F6?style=flat-square" height="10" alt="">&nbsp; Frontend Development</h3>
+<p>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/react/react-original.svg" alt="React.js" title="React.js" height="44">&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/typescript/typescript-original.svg" alt="TypeScript" title="TypeScript" height="44">&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/javascript/javascript-original.svg" alt="JavaScript" title="JavaScript" height="44">&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/html5/html5-original.svg" alt="HTML5" title="HTML5" height="44">&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/css3/css3-original.svg" alt="CSS3" title="CSS3" height="44">&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/bootstrap/bootstrap-original.svg" alt="Bootstrap" title="Bootstrap" height="44">
+</p>
+<p><sub>React.js &nbsp;·&nbsp; TypeScript &nbsp;·&nbsp; JavaScript &nbsp;·&nbsp; HTML5 &nbsp;·&nbsp; CSS3 &nbsp;·&nbsp; Bootstrap</sub></p>
+
+<h3><img src="https://img.shields.io/badge/-%20-16A36A?style=flat-square" height="10" alt="">&nbsp; Backend Development</h3>
+<p>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/csharp/csharp-original.svg" alt="C#" title="C#" height="44">&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/dot-net/dot-net-original.svg" alt=".NET" title=".NET" height="44">&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/dotnetcore/dotnetcore-original.svg" alt="ASP.NET Core" title="ASP.NET Core" height="44">&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/python/python-original.svg" alt="Python" title="Python" height="44">
+</p>
+<p><sub>C# &nbsp;·&nbsp; .NET &nbsp;·&nbsp; ASP.NET Core &nbsp;·&nbsp; Python</sub></p>
+
+<h3><img src="https://img.shields.io/badge/-%20-8B5CF6?style=flat-square" height="10" alt="">&nbsp; Database</h3>
+<p>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/microsoftsqlserver/microsoftsqlserver-plain.svg" alt="SQL Server" title="SQL Server" height="44">&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/mysql/mysql-original.svg" alt="MySQL" title="MySQL" height="44">
+</p>
+<p><sub>Microsoft SQL Server &nbsp;·&nbsp; MySQL</sub></p>
+
+<h3><img src="https://img.shields.io/badge/-%20-142B45?style=flat-square" height="10" alt="">&nbsp; Development Tools</h3>
+<p>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/git/git-original.svg" alt="Git" title="Git" height="44">&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/github/github-original.svg" alt="GitHub" title="GitHub" height="44">&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/vscode/vscode-original.svg" alt="VS Code" title="VS Code" height="44">&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/visualstudio/visualstudio-plain.svg" alt="Visual Studio" title="Visual Studio" height="44">&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/swagger/swagger-original.svg" alt="Swagger" title="Swagger" height="44">
+</p>
+<p><sub>Git &nbsp;·&nbsp; GitHub &nbsp;·&nbsp; VS Code &nbsp;·&nbsp; Visual Studio &nbsp;·&nbsp; Swagger</sub></p>
+
+<h3><img src="https://img.shields.io/badge/-%20-16A36A?style=flat-square" height="10" alt="">&nbsp; AI Development Tools</h3>
+<p>
+  <img src="assets/icons/chatgpt.svg" alt="ChatGPT" title="ChatGPT" height="44">&nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/anthropic/8B5CF6" alt="Claude Code" title="Claude Code" height="44">&nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/google/16A36A" alt="Antigravity" title="Antigravity" height="44">
+</p>
+<p><sub>ChatGPT &nbsp;·&nbsp; Claude Code &nbsp;·&nbsp; Antigravity</sub></p>
+
+<h3><img src="https://img.shields.io/badge/-%20-3B82F6?style=flat-square" height="10" alt="">&nbsp; Design and Creative Tools</h3>
+<p>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/photoshop/photoshop-original.svg" alt="Photoshop" title="Photoshop" height="44">&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/premierepro/premierepro-original.svg" alt="Premiere Pro" title="Premiere Pro" height="44">&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/canva/canva-original.svg" alt="Canva" title="Canva" height="44">
+</p>
+<p><sub>Adobe Photoshop &nbsp;·&nbsp; Adobe Premiere Pro &nbsp;·&nbsp; Canva</sub></p>
 
 ---
 
 <h2><img src="https://img.shields.io/badge/-%20-3B82F6?style=flat-square" height="14" alt="">&nbsp; Featured Projects</h2>
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <a href="https://github.com/Kashifhussain241/portfolio">
-        <img src="assets/screenshots/portfolio.png" alt="Personal Developer Portfolio screenshot" width="100%">
-      </a>
-      <h3>Personal Developer Portfolio</h3>
-      <p>Responsive developer portfolio showcasing selected projects, technical skills, and contact details.</p>
-      <ul>
-        <li>Clean, mobile-friendly layout built with React.js</li>
-        <li>Interactive project showcase and contact section</li>
-        <li>Deployed live on GitHub Pages</li>
-      </ul>
-      <p>
-        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/react/react-original.svg" alt="React.js" height="28">&nbsp;
-        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/javascript/javascript-original.svg" alt="JavaScript" height="28">&nbsp;
-        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/html5/html5-original.svg" alt="HTML5" height="28">&nbsp;
-        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/css3/css3-original.svg" alt="CSS3" height="28">
-      </p>
-      <p>
-        <a href="https://github.com/Kashifhussain241/portfolio"><b>Repository</b></a> &nbsp;·&nbsp;
-        <a href="https://kashifhussain241.github.io/portfolio/"><b>Live Demo</b></a>
-      </p>
-    </td>
-    <td width="50%" valign="top">
-      <img src="assets/screenshots/tj-sports-complex.png" alt="TJ Sports Complex application screenshot" width="100%">
-      <h3>TJ Sports Complex</h3>
-      <p>Sports facility management web application with tournament scheduling and membership management features.</p>
-      <ul>
-        <li>Tournament and match scheduling workflows</li>
-        <li>Member registration and facility management</li>
-        <li>ASP.NET Core REST API with SQL Server persistence</li>
-      </ul>
-      <p>
-        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/react/react-original.svg" alt="React.js" height="28">&nbsp;
-        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/csharp/csharp-original.svg" alt="C#" height="28">&nbsp;
-        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/dotnetcore/dotnetcore-original.svg" alt="ASP.NET Core" height="28">&nbsp;
-        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/microsoftsqlserver/microsoftsqlserver-plain.svg" alt="Microsoft SQL Server" height="28">
-      </p>
-      <p>
-        <a href="https://app.drovby.com"><b>User Interface</b></a> &nbsp;·&nbsp;
-        <a href="https://admin.drovby.com/admin/login"><b>Admin Interface</b></a><br>
-        <sub><i>Private company repository</i></sub>
-      </p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <img src="assets/screenshots/drovby.png" alt="Drovby application screenshot" width="100%">
-      <h3>Drovby (DriverDoc)</h3>
-      <p>Vehicle maintenance management application powered by an ASP.NET Core REST API and SQL Server backend.</p>
-      <ul>
-        <li>Vehicle service history and maintenance tracking</li>
-        <li>RESTful API endpoints for records and schedules</li>
-        <li>Relational SQL Server data model</li>
-      </ul>
-      <p>
-        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/react/react-original.svg" alt="React.js" height="28">&nbsp;
-        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/dotnetcore/dotnetcore-original.svg" alt="ASP.NET Core Web API" height="28">&nbsp;
-        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/microsoftsqlserver/microsoftsqlserver-plain.svg" alt="Microsoft SQL Server" height="28">
-      </p>
-      <p>
-        <a href="https://app.drovby.com"><b>User Interface</b></a> &nbsp;·&nbsp;
-        <a href="https://admin.drovby.com/admin/login"><b>Admin Interface</b></a><br>
-        <sub><i>Private company repository</i></sub>
-      </p>
-    </td>
-    <td width="50%"></td>
-  </tr>
-</table>
+<h3>Personal Developer Portfolio</h3>
+<p align="center">
+  <a href="https://github.com/Kashifhussain241/portfolio">
+    <img src="assets/screenshots/portfolio.png" alt="Personal Developer Portfolio screenshot" width="100%">
+  </a>
+</p>
+<p>Responsive developer portfolio showcasing selected projects, technical skills, and contact details.</p>
+<ul>
+  <li>Clean, mobile-friendly layout built with React.js</li>
+  <li>Interactive project showcase and contact section</li>
+  <li>Deployed live on GitHub Pages</li>
+</ul>
+<p>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/react/react-original.svg" alt="React.js" height="28">&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/javascript/javascript-original.svg" alt="JavaScript" height="28">&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/html5/html5-original.svg" alt="HTML5" height="28">&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/css3/css3-original.svg" alt="CSS3" height="28">
+</p>
+<p>
+  <a href="https://github.com/Kashifhussain241/portfolio"><b>Repository</b></a> &nbsp;·&nbsp;
+  <a href="https://kashifhussain241.github.io/portfolio/"><b>Live Demo</b></a>
+</p>
+
+<br>
+
+<h3>TJ Sports Complex</h3>
+<p align="center">
+  <img src="assets/screenshots/tj-sports-complex.png" alt="TJ Sports Complex application screenshot" width="100%">
+</p>
+<p>Sports facility management web application with tournament scheduling and membership management features.</p>
+<ul>
+  <li>Tournament and match scheduling workflows</li>
+  <li>Member registration and facility management</li>
+  <li>ASP.NET Core REST API with SQL Server persistence</li>
+</ul>
+<p>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/react/react-original.svg" alt="React.js" height="28">&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/csharp/csharp-original.svg" alt="C#" height="28">&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/dotnetcore/dotnetcore-original.svg" alt="ASP.NET Core" height="28">&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/microsoftsqlserver/microsoftsqlserver-plain.svg" alt="Microsoft SQL Server" height="28">
+</p>
+<p><i>Private / In-progress repository</i></p>
+
+<br>
+
+<h3>Drovby (DriverDoc)</h3>
+<p align="center">
+  <img src="assets/screenshots/drovby.png" alt="Drovby application screenshot" width="100%">
+</p>
+<p>Vehicle maintenance management application powered by an ASP.NET Core REST API and SQL Server backend.</p>
+<ul>
+  <li>Vehicle service history and maintenance tracking</li>
+  <li>RESTful API endpoints for records and schedules</li>
+  <li>Relational SQL Server data model</li>
+</ul>
+<p>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/react/react-original.svg" alt="React.js" height="28">&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/dotnetcore/dotnetcore-original.svg" alt="ASP.NET Core Web API" height="28">&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/microsoftsqlserver/microsoftsqlserver-plain.svg" alt="Microsoft SQL Server" height="28">
+</p>
+<p>
+  <a href="https://app.drovby.com"><b>User Interface</b></a> &nbsp;·&nbsp;
+  <a href="https://admin.drovby.com/admin/login"><b>Admin Interface</b></a><br>
+  <sub><i>Private company repository</i></sub>
+</p>
 
 ---
 
@@ -217,7 +189,7 @@
 <h2><img src="https://img.shields.io/badge/-%20-3B82F6?style=flat-square" height="14" alt="">&nbsp; Contribution Snake</h2>
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/Kashifhussain241/Kashifhussain241/output/github-contribution-grid-snake.svg" alt="GitHub contribution snake animation for Kashifhussain241">
+  <img src="https://raw.githubusercontent.com/Kashifhussain241/Kashifhussain241/output/github-contribution-grid-snake.svg" alt="GitHub contribution snake animation for Kashifhussain241" width="100%">
 </p>
 
 ---
