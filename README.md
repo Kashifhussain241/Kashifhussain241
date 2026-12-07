@@ -34,10 +34,6 @@
 
 <h2><img src="https://img.shields.io/badge/-%20-3B82F6?style=flat-square" height="14" alt="">&nbsp; About Me</h2>
 
-<p align="center">
-  <img src="assets/about-illustration.svg" alt="Developer workspace illustration showing REST APIs, React UI, and SQL Server" width="300">
-</p>
-
 <p>
   I'm a Software Engineer who builds modern web applications, backend systems, REST APIs, and database-driven software. I enjoy turning real requirements into clean, maintainable, practical solutions, from the React interface to the ASP.NET Core API and the SQL Server database behind it.
 </p>
