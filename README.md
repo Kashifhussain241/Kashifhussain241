@@ -119,6 +119,9 @@
 
 ### TJ Sports Complex
 <p>Sports facility management web application with tournament scheduling and membership management features (private/in-progress).</p>
+<p align="center">
+  <img src="assets/screenshots/tj-sports-complex.png" alt="TJ Sports Complex application screenshot" width="480" />
+</p>
 <p>
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/react/react-original.svg" alt="React" height="28" />&nbsp;
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/csharp/csharp-original.svg" alt="C#" height="28" />&nbsp;
