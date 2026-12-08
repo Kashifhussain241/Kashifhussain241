@@ -27,12 +27,23 @@
 
 ## About Me
 
+<table>
+  <tr>
+    <td valign="top" width="60%">
+
 - BS Software Engineering (BSSE) graduate.
 - Full-stack developer interested in building practical, maintainable web applications.
 - Frontend: HTML, CSS, JavaScript, React, and Bootstrap.
 - Backend: C#, ASP.NET Core, Node.js, and Python.
 - Databases: SQL Server and MySQL.
 - Currently seeking junior/entry-level software development opportunities and improving through hands-on projects.
+
+    </td>
+    <td align="center" width="40%">
+      <img src="assets/about-illustration.svg" alt="Animated 3D developer workspace illustration" width="320" />
+    </td>
+  </tr>
+</table>
 
 ---
 
