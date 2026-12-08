@@ -129,6 +129,9 @@
 
 ### Drovby (DriverDoc)
 <p>Vehicle maintenance management application powered by an ASP.NET Core REST API and SQL Server backend.</p>
+<p align="center">
+  <img src="assets/screenshots/drovby.png" alt="Drovby application screenshot" width="480" />
+</p>
 <p>
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/react/react-original.svg" alt="React" height="28" />&nbsp;
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/dotnetcore/dotnetcore-original.svg" alt="ASP.NET Core Web API" height="28" />&nbsp;
