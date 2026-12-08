@@ -1,0 +1,92 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" width="1500" height="280" viewBox="0 0 1500 280" role="img" aria-label="Kashif Hussain full-stack developer banner">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0b1220"/>
+      <stop offset="45%" stop-color="#0d1b2a"/>
+      <stop offset="100%" stop-color="#111827"/>
+    </linearGradient>
+    <linearGradient id="glow" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#39c5f0" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#39c5f0" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#2f81f7" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#39c5f0"/>
+      <stop offset="100%" stop-color="#2f81f7"/>
+    </linearGradient>
+    <filter id="softGlow">
+      <feGaussianBlur stdDeviation="3" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#1f2d3f" stroke-width="1"/>
+    </pattern>
+  </defs>
+
+  <rect width="1500" height="280" rx="18" fill="url(#bg)"/>
+  <rect width="1500" height="280" rx="18" fill="url(#grid)" opacity="0.45"/>
+  <rect x="0" y="0" width="1500" height="280" rx="18" fill="none" stroke="#1f3a5f" stroke-width="1.5"/>
+
+  <!-- ambient glows -->
+  <ellipse cx="250" cy="40" rx="260" ry="120" fill="#2f81f7" opacity="0.08"/>
+  <ellipse cx="1200" cy="230" rx="320" ry="140" fill="#39c5f0" opacity="0.07"/>
+  <ellipse cx="780" cy="140" rx="220" ry="90" fill="#a371f7" opacity="0.04"/>
+
+  <!-- decorative code window left -->
+  <g transform="translate(70,48)" opacity="0.92">
+    <rect x="0" y="0" width="360" height="184" rx="10" fill="#0f1722" stroke="#243b53" stroke-width="1.2"/>
+    <rect x="0" y="0" width="360" height="30" rx="10" fill="#162235"/>
+    <rect x="0" y="20" width="360" height="10" fill="#162235"/>
+    <circle cx="18" cy="15" r="5" fill="#f85149" opacity="0.9"/>
+    <circle cx="36" cy="15" r="5" fill="#d29922" opacity="0.9"/>
+    <circle cx="54" cy="15" r="5" fill="#3fb950" opacity="0.9"/>
+    <text x="120" y="19" font-family="Consolas, 'Courier New', monospace" font-size="11" fill="#7d8590">portfolio.tsx</text>
+    <text font-family="Consolas, 'Courier New', monospace" font-size="13">
+      <tspan x="22" y="62" fill="#7d8590">01</tspan><tspan x="52" y="62" fill="#ff7b72">const</tspan><tspan x="98" y="62" fill="#79c0ff"> developer</tspan><tspan x="182" y="62" fill="#e6edf3"> = {</tspan>
+      <tspan x="22" y="84" fill="#7d8590">02</tspan><tspan x="70" y="84" fill="#e6edf3">name:</tspan><tspan x="118" y="84" fill="#a5d6ff"> "Kashif Hussain"</tspan><tspan x="262" y="84" fill="#e6edf3">,</tspan>
+      <tspan x="22" y="106" fill="#7d8590">03</tspan><tspan x="70" y="106" fill="#e6edf3">role:</tspan><tspan x="118" y="106" fill="#a5d6ff"> "Full-Stack Dev"</tspan><tspan x="262" y="106" fill="#e6edf3">,</tspan>
+      <tspan x="22" y="128" fill="#7d8590">04</tspan><tspan x="70" y="128" fill="#e6edf3">stack:</tspan><tspan x="124" y="128" fill="#e6edf3">[</tspan><tspan x="134" y="128" fill="#a5d6ff">"React"</tspan><tspan x="194" y="128" fill="#e6edf3">,</tspan><tspan x="204" y="128" fill="#a5d6ff">".NET"</tspan><tspan x="252" y="128" fill="#e6edf3">],</tspan>
+      <tspan x="22" y="150" fill="#7d8590">05</tspan><tspan x="70" y="150" fill="#e6edf3">focus:</tspan><tspan x="124" y="150" fill="#a5d6ff">"Build. Learn. Ship."</tspan>
+      <tspan x="22" y="172" fill="#7d8590">06</tspan><tspan x="52" y="172" fill="#e6edf3">};</tspan>
+    </text>
+  </g>
+
+  <!-- center content -->
+  <g transform="translate(500,72)">
+    <text x="0" y="0" font-family="Segoe UI, Arial, sans-serif" font-size="16" fill="#7ee7ff" letter-spacing="5">WELCOME TO MY GITHUB PROFILE</text>
+    <text x="0" y="58" font-family="Segoe UI, Arial, sans-serif" font-size="56" font-weight="700" fill="#f0f6fc">Kashif Hussain</text>
+    <text x="0" y="98" font-family="Segoe UI, Arial, sans-serif" font-size="28" font-weight="500" fill="#39c5f0">Full-Stack Developer</text>
+    <rect x="0" y="120" width="280" height="3" rx="1.5" fill="url(#accent)" filter="url(#softGlow)"/>
+    <text x="0" y="156" font-family="Segoe UI, Arial, sans-serif" font-size="17" fill="#9da7b3">React  &#8226;  C# / ASP.NET Core  &#8226;  Node.js  &#8226;  SQL Server</text>
+  </g>
+
+  <!-- right decorative network/city silhouette -->
+  <g transform="translate(1120,30)" opacity="0.9">
+    <path d="M40 210 L40 120 L90 90 L140 120 L140 210 Z" fill="none" stroke="#26476a" stroke-width="1.2"/>
+    <path d="M90 90 L90 210" stroke="#26476a" stroke-width="1"/>
+    <path d="M60 140 h20 M60 160 h20 M60 180 h20 M100 140 h20 M100 160 h20 M100 180 h20" stroke="#39c5f0" stroke-width="1" opacity="0.5"/>
+    <path d="M170 210 L170 70 L230 40 L290 70 L290 210 Z" fill="none" stroke="#2f5f8f" stroke-width="1.3"/>
+    <path d="M230 40 L230 210" stroke="#2f5f8f" stroke-width="1"/>
+    <path d="M185 90 h15 M185 110 h15 M185 130 h15 M185 150 h15 M185 170 h15 M250 90 h15 M250 110 h15 M250 130 h15 M250 150 h15 M250 170 h15" stroke="#2f81f7" stroke-width="1" opacity="0.55"/>
+    <rect x="210" y="175" width="40" height="35" rx="2" fill="none" stroke="#39c5f0" stroke-width="1" opacity="0.6"/>
+    <path d="M300 210 L300 130 L335 110 L370 130 L370 210 Z" fill="none" stroke="#26476a" stroke-width="1.1"/>
+    <path d="M315 145 h10 M315 165 h10 M315 185 h10 M345 145 h10 M345 165 h10 M345 185 h10" stroke="#39c5f0" stroke-width="1" opacity="0.4"/>
+    <line x1="0" y1="210" x2="390" y2="210" stroke="#39c5f0" stroke-width="1.5" opacity="0.5"/>
+    <!-- connection nodes -->
+    <circle cx="230" cy="40" r="4" fill="#39c5f0" filter="url(#softGlow)"/>
+    <circle cx="90" cy="90" r="3" fill="#2f81f7" filter="url(#softGlow)"/>
+    <circle cx="335" cy="110" r="3" fill="#39c5f0" filter="url(#softGlow)"/>
+    <line x1="90" y1="90" x2="230" y2="40" stroke="#2f81f7" stroke-width="0.8" opacity="0.4"/>
+    <line x1="230" y1="40" x2="335" y2="110" stroke="#39c5f0" stroke-width="0.8" opacity="0.4"/>
+    <circle cx="20" cy="170" r="2" fill="#39c5f0" opacity="0.8"/>
+    <circle cx="370" cy="60" r="2" fill="#a371f7" opacity="0.8"/>
+    <circle cx="160" cy="20" r="2" fill="#3fb950" opacity="0.8"/>
+  </g>
+
+  <!-- bottom accent line -->
+  <rect x="40" y="258" width="1420" height="1" fill="url(#glow)"/>
+  <text x="750" y="248" font-family="Consolas, 'Courier New', monospace" font-size="12" fill="#506070" text-anchor="middle">&lt;build clean=&quot;true&quot; practical=&quot;true&quot; /&gt;</text>
+</svg>
