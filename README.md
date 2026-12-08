@@ -19,7 +19,7 @@
     <img src="https://img.shields.io/badge/Portfolio-Live%20Site-2F81F7?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio website" />
   </a>
   <a href="mailto:kashif.com.pk123@gmail.com">
-    <img src="https://img.shields.io/badge/Email-Contact%20Me-16A36A?style=for-the-badge&logo=gmail&logoColor=white" alt="Email Kashif Hussain" />
+    <img src="https://img.shields.io/badge/Email-Contact%20Me-2F81F7?style=for-the-badge&logo=gmail&logoColor=white" alt="Email Kashif Hussain" />
   </a>
 </p>
 
@@ -159,7 +159,7 @@
     <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="Connect on LinkedIn" />
   </a>
   <a href="mailto:kashif.com.pk123@gmail.com">
-    <img src="https://img.shields.io/badge/Email-Send%20a%20Message-16A36A?style=for-the-badge&logo=gmail&logoColor=white" alt="Send an email" />
+    <img src="https://img.shields.io/badge/Email-Send%20a%20Message-2F81F7?style=for-the-badge&logo=gmail&logoColor=white" alt="Send an email" />
   </a>
   <a href="https://software-engineer-kashif-hussain.vercel.app/">
     <img src="https://img.shields.io/badge/Portfolio-Visit%20Site-2F81F7?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Visit portfolio" />
