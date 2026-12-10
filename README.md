@@ -31,7 +31,7 @@
   <tr>
     <td valign="top" width="60%">
 
-- BS Software Engineering (BSSE) 
+- BS-Software Engineering (BSSE) 
 - Full-stack developer interested in building practical, maintainable web applications.
 - Frontend: HTML, CSS, JavaScript, React, and Bootstrap.
 - Backend: C#, ASP.NET Core, Node.js, and Python.
