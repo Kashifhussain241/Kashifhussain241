@@ -29,7 +29,7 @@
 
 <table>
   <tr>
-    <td valign="top" width="60%">
+    <td valign="top" width="65%">
 
 - BS-Software Engineering (BSSE) 
 - Full-stack developer interested in building practical, maintainable web applications.
