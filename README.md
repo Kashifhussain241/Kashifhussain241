@@ -1,5 +1,5 @@
 ﻿<div align="center">
-  <img src="assets/profile-banner.svg" alt="Kashif Hussain - Full-Stack Developer banner" width="100%" />
+  <img src="assets/profile-banner.svg" alt="Kashif Hussain / Full-Stack Developer banner" width="100%" />
 </div>
 
 <h1 align="center">Kashif Hussain &mdash; Full-Stack Developer &#128293;</h1>
