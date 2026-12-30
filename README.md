@@ -35,7 +35,7 @@
 - Full-stack developer interested in building practical, maintainable web applications.
 - Frontend: HTML, CSS, JavaScript, React, and Bootstrap.
 - Backend: C#, ASP.NET Core, Node.js, and Python.
-- Databases: SQL Server and MySQL.
+- Databases: SQL Server and (MySQL).
 - Currently seeking junior/entry-level software development opportunities and improving through hands-on projects.
 
     </td>
